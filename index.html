@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>AI Environment Classification System</title>
+
+    <link rel="stylesheet"
+          href="{{ url_for('static', filename='css/style.css') }}">
+</head>
+
+<body>
+
+    <header>
+        <h1>AI-Based Environment Classification System</h1>
+        <p>Artificial Intelligence Task Environment Analysis</p>
+    </header>
+
+    <main>
+
+        <section class="intro">
+            <h2>Chess Environment Analysis</h2>
+
+            <p>
+                Analyse the Chess environment using five fundamental
+                Artificial Intelligence properties.
+            </p>
+
+            <button onclick="analyseChess()">
+                Analyse Chess Environment
+            </button>
+        </section>
+
+        <section id="results" class="results">
+
+            <h2>Classification Results</h2>
+
+            <div id="result-container">
+                <p>Click the button above to view the results.</p>
+            </div>
+
+        </section>
+
+    </main>
+
+    <footer>
+        <p>AI-Based Environment Classification System | Mini Project</p>
+    </footer>
+
+    <script src="{{ url_for('static', filename='js/script.js') }}"></script>
+
+</body>
+</html>
